@@ -1,0 +1,28 @@
+{
+  "name": "mtm6407-static-site-amit200407",
+  "version": "1.0.0",
+  "description": "GTA VI personal interest website built using VitePress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amit200407/mtm6407-static-site-amit200407.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amit200407/mtm6407-static-site-amit200407/issues"
+  },
+  "homepage": "https://github.com/amit200407/mtm6407-static-site-amit200407#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.46"
+  }
+}
